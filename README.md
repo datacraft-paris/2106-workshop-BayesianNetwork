@@ -1,4 +1,9 @@
-# 2106-Wuillemin-BayesianNetwork
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+# RÉSEAUX BAYÉSIENS : APPRENTISSAGE STATISTIQUE, EXPLICABILITÉ ET CAUSALITÉ - 2021/06/17
 
 
 # PyAgrum cheatsheet
